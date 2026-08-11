@@ -2,7 +2,7 @@
 
 A day-by-day learning journey building real-world UI components and landing pages using only HTML and CSS. No frameworks, no JavaScript — just mastery of the fundamentals.
 
-**Live Demo:** https://yourusername.github.io/html-css-36-projects/
+**Live Demo:** https://aizaz-developer.github.io/36-HTML-CSS-Projects/
 
 ---
 
@@ -10,8 +10,8 @@ A day-by-day learning journey building real-world UI components and landing page
 
 | # | Project | Status | Live Demo | Key Skill |
 |---|---------|--------|-----------|-----------|
-| 01 | Simple Navbar | In Progress | [View](./01-simple-navbar/) | CSS Custom Properties, Flexbox |
-| 02 | Button Set | Pending | — | Pseudo-classes, Transitions |
+| 01 | Simple Navbar | ✅ Completed | [View](./01-simple-navbar/) | CSS Custom Properties, Flexbox |
+| 02 | Button Set | ✅ Completed | [View](./02-Button-Set/) | Pseudo-classes, Transitions |
 | 03 | Basic Card | Pending | — | Box-shadow, Border-radius |
 | 04 | Footer with Social Icons | Pending | — | Semantic HTML, Icon alignment |
 | 05 | Contact Form | Pending | — | Form styling, Focus states |
@@ -47,7 +47,3 @@ A day-by-day learning journey building real-world UI components and landing page
 | 35 | Apple Product Section Clone | Pending | — | Minimal whitespace |
 | 36 | Amazon Product Page Clone | Pending | — | Complex two-column |
 | 37 | Admin Dashboard UI | Pending | — | Full Grid mastery, Dark mode |
-
----
-
-
